@@ -176,6 +176,14 @@ dir /s C:\Users\kevin\.workbuddy\neodata-financial-search\scripts\query.py
 2. 调用 `deliver_attachments` 交付文件
 3. 更新 `.workbuddy/memory/YYYY-MM-DD.md` 记录工作日志
 4. 更新 `.workbuddy/memory/MEMORY.md` 补充新发现/规则变更
+5. **推送到 GitHub**（自动备份复盘报告）：
+   ```bash
+   cd <项目目录>
+   git add -A
+   git commit -m "feat: daily review YYYY-MM-DD"
+   git push origin main
+   ```
+   如果 `git push` 遇到 SSH 鉴权失败，检查 GitHub SSH key 是否配置：`ssh -T git@github.com`
 
 ## 执行时机
 
